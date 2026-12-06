@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/35932191/README.1.md)
 # Songle
 
 Songle is a Java-based search engine that implements classical information retrieval techniques for text indexing, ranked search, spelling correction, and document clustering.
